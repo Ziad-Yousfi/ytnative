@@ -23,6 +23,7 @@ The ytnative simulator (`cargo xtask sim`, `crates/app/src/sim/`) builds these c
 - `base/src/task/watchdog.rs`: no `pthread_self` (main thread id 0) and `probe_main_thread` returns
   false (no SIGUSR2 freeze probe / crash tracer); `handler_is_ours` is Unix-only.
 - `gfx/src/text.rs`: `app_font_path` builds the path from UTF-8 (no `OsStrExt::from_bytes`).
+- `gfx/src/rtl.rs`: `win_ttf` (HarfBuzz shaping via `SDL2_ttf.dll` 2.20+) and `fallback_bidi` (UAX #9) when `libass-plx` is absent on Windows.
 - `platform/src/lib.rs`: `storage` (the on-TV storage-helper client: fd passing, openat, statvfs, uid
   checks) is replaced by `platform/src/storage/win_stub.rs` (new file: `state`, `wire` and a no-op
   `diagnostics::activation`, all `webos.rs` needs).
