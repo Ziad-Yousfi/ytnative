@@ -78,9 +78,15 @@ static hb_face_t *shared_face(const char *path)
     for (int i = 0; i < TEXT_FACE_FILES; i++) {
         if (face_files[i].path)
             continue;
-        hb_blob_t *blob = hb_blob_create_from_file_or_fail(path);
-        if (!blob)
+        /* hb_blob_create_from_file_or_fail was added in HarfBuzz 2.9.0 (2021-03).
+         * Older webOS firmware ships HarfBuzz 1.x/2.x; use hb_blob_create_from_file
+         * (available since HarfBuzz 1.0, 2014) which returns an empty blob on failure
+         * instead of NULL -- detect failure by checking the blob length. */
+        hb_blob_t *blob = hb_blob_create_from_file(path);
+        if (!blob || hb_blob_get_length(blob) == 0) {
+            if (blob) hb_blob_destroy(blob);
             return NULL;
+        }
         hb_face_t *face = hb_face_create(blob, 0);
         hb_blob_destroy(blob);
         char *copy = strdup(path);

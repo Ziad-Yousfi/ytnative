@@ -1,1 +1,2 @@
 - Fixed: Arabic characters in video titles and UI text now render in the Windows simulator via SDL2_ttf HarfBuzz shaping and UAX #9 bidi reordering
+- Fixed: Arabic characters now render correctly on the TV (webOS) — `hb_blob_create_from_file_or_fail` (HarfBuzz 2.9+) replaced by `hb_blob_create_from_file` (HarfBuzz 1.0+, present on all webOS firmware) so the shaping library loads successfully on older LG firmware versions
