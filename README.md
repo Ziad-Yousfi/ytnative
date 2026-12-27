@@ -1,4 +1,15 @@
+<div align="center">
+
+<img src="assets/icon-512.png" alt="Logo" width="140" />
+
 # ytnative: SmartTube for LG webOS
+
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/OpenGL%20ES-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL ES" />
+<img src="https://img.shields.io/badge/LG%20webOS-A50034?style=for-the-badge&logo=lg&logoColor=white" alt="LG webOS" />
+<img src="https://img.shields.io/badge/License%20GPL--3.0-3F7A46?style=for-the-badge" alt="License GPL-3.0" />
+
+</div>
 
 **ytnative is basically [SmartTube](https://github.com/yuliskov/smarttube) ported to LG webOS TVs.**
 It is the same idea (an ad-free YouTube client made for the TV, with SponsorBlock, DeArrow,
