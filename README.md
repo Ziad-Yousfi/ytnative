@@ -4,10 +4,10 @@
 
 # ytnative: SmartTube for LG webOS
 
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/OpenGL%20ES-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL ES" />
-<img src="https://img.shields.io/badge/LG%20webOS-A50034?style=for-the-badge&logo=lg&logoColor=white" alt="LG webOS" />
-<img src="https://img.shields.io/badge/License%20GPL--3.0-3F7A46?style=for-the-badge" alt="License GPL-3.0" />
+<img src="assets/badges/rust.svg" alt="Rust" />
+<img src="assets/badges/opengl-es.svg" alt="OpenGL ES" />
+<img src="assets/badges/lg-webos.svg" alt="LG webOS" />
+<img src="assets/badges/license-gpl-3.0.svg" alt="License GPL-3.0" />
 
 </div>
 
